@@ -9,6 +9,7 @@
     "ios": "expo start --ios",
     "web": "expo start --web"
   },
+  "license": "MIT",
   "dependencies": {
     "@react-native-community/slider": "^5.1.2",
     "expo": "~54.0.33",
